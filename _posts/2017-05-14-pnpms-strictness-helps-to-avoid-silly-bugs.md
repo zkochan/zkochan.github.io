@@ -116,7 +116,7 @@ A month later after publishing this article, I have found out that it is possibl
 
 > Only your direct dependencies will show in node_modules and everything they depend on will be flattened in their node_modules folders.
 
-To achieve this, just run npm with the [--global-style](https://docs.npmjs.com/misc/config#global-style) option or change its value in the configs via `npm c set global-style true`.
+To achieve this, just run npm with the [--install-strategy](https://docs.npmjs.com/cli/v11/using-npm/config#install-strategy) option or change its value in the configs via `npm c set install-strategy shallow`.
 
 ## Do you want to give pnpm a try?
 
